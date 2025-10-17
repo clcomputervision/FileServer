@@ -1,0 +1,7 @@
+API_KEYS=[mysecret123,otherkey456,superkey789]
+HEARTBEAT_INTERVAL=125
+SERVER_PORT=4433
+SERVE_FOLDER=H:/ref/MFC_Apps/server_serve
+DOWNLOAD_FOLDER=H:/ref/MFC_Apps/server_download
+SSL_CERT_FILE=H:/ref/MFC_Apps/cert.pem
+SSL_KEY_FILE=H:/ref/MFC_Apps/key.pem
